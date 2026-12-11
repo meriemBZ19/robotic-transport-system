@@ -98,3 +98,7 @@ avr-objcopy -O ihex -R .eeprom robotic_transport.elf robotic_transport.hex
 ## Project Type
 
 Academic Group Project – Embedded Systems / Robotics
+
+Authors :
+Meriem Boudebza  BSc Computer Science (AI), SEGi University / University of Hertfordshire.
+mahrukh mazar
